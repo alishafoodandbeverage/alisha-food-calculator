@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Alisha Food & Beverage | BD Taka Calculator</title>
+
+    <link rel="stylesheet" href="calculator.css">
+
+</head>
+
+<body>
+
+    <!-- Watermark -->
+    <div class="watermark"></div>
+
+    <div class="calculator-container">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <img src="logo.png"
+                 alt="Alisha Food & Beverage"
+                 class="logo">
+
+            <h1>BD Taka Calculator</h1>
+
+            <p>নোট গুনে টাকা হিসাব করুন</p>
+
+        </header>
+
+        <!-- Total -->
+
+        <section class="total-section">
+
+            <span class="total-title">
+
+                মোট টাকা
+
+            </span>
+
+            <h2 id="grand-total">
+
+                ৳ 0
+
+            </h2>
+
+        </section>
+
+        <!-- Notes Grid -->
+
+        <section class="notes-grid">
+
+            <!-- 1000 -->
+
+            <div class="note-card note1000">
+
+                <h3>৳1000</h3>
+
+                <div class="counter">
+
+                    <button
+                        onclick="changeValue('note1000',-1)">
+                        −
+                    </button>
+
+                    <input
+                        type="number"
+                        id="note1000"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button
+                        onclick="changeValue('note1000',1)">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="subtotal"
+                     id="sub-note1000">
+
+                    = ৳0
+
+                </div>
+
+            </div>
+
+            <!-- 500 -->
+
+            <div class="note-card note500">
+
+                <h3>৳500</h3>
+
+                <div class="counter">
+
+                    <button
+                        onclick="changeValue('note500',-1)">
+                        −
+                    </button>
+
+                    <input
+                        type="number"
+                        id="note500"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button
+                        onclick="changeValue('note500',1)">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="subtotal"
+                     id="sub-note500">
+
+                    = ৳0
+
+                </div>
+
+            </div>
+
+            <!-- 200 -->
+
+            <div class="note-card note200">
+
+                <h3>৳200</h3>
+
+                <div class="counter">
+
+                    <button
+                        onclick="changeValue('note200',-1)">
+                        −
+                    </button>
+
+                    <input
+                        type="number"
+                        id="note200"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button
+                        onclick="changeValue('note200',1)">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="subtotal"
+                     id="sub-note200">
+
+                    = ৳0
+
+                </div>
+
+            </div>
+
+            <!-- 100 -->
+
+            <div class="note-card note100">
+
+                <h3>৳100</h3>
+
+                <div class="counter">
+
+                    <button
+                        onclick="changeValue('note100',-1)">
+                        −
+                    </button>
+
+                    <input
+                        type="number"
+                        id="note100"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button
+                        onclick="changeValue('note100',1)">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="subtotal"
+                     id="sub-note100">
+
+                    = ৳0
+
+                </div>
+
+            </div>
+
+            <!-- 50 -->
+
+            <div class="note-card note50">
+
+                <h3>৳50</h3>
+
+                <div class="counter">
+
+                    <button
+                        onclick="changeValue('note50',-1)">
+                        −
+                    </button>
+
+                    <input
+                        type="number"
+                        id="note50"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button
+                        onclick="changeValue('note50',1)">
+                        +
+                    </button>
+
+                </div>
+
+                <div class="subtotal"
+                     id="sub-note50">
+
+                    = ৳0
+
+                </div>
+
+            </div>            <!-- 20 -->
+            <div class="note-card note20">
+
+                <h3>৳20</h3>
+
+                <div class="counter">
+
+                    <button onclick="changeValue('note20',-1)">−</button>
+
+                    <input
+                        type="number"
+                        id="note20"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button onclick="changeValue('note20',1)">+</button>
+
+                </div>
+
+                <div class="subtotal" id="sub-note20">
+                    = ৳0
+                </div>
+
+            </div>
+
+            <!-- 10 -->
+            <div class="note-card note10">
+
+                <h3>৳10</h3>
+
+                <div class="counter">
+
+                    <button onclick="changeValue('note10',-1)">−</button>
+
+                    <input
+                        type="number"
+                        id="note10"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button onclick="changeValue('note10',1)">+</button>
+
+                </div>
+
+                <div class="subtotal" id="sub-note10">
+                    = ৳0
+                </div>
+
+            </div>
+
+            <!-- 5 -->
+            <div class="note-card note5">
+
+                <h3>৳5</h3>
+
+                <div class="counter">
+
+                    <button onclick="changeValue('note5',-1)">−</button>
+
+                    <input
+                        type="number"
+                        id="note5"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button onclick="changeValue('note5',1)">+</button>
+
+                </div>
+
+                <div class="subtotal" id="sub-note5">
+                    = ৳0
+                </div>
+
+            </div>
+
+            <!-- 2 -->
+            <div class="note-card note2">
+
+                <h3>৳2</h3>
+
+                <div class="counter">
+
+                    <button onclick="changeValue('note2',-1)">−</button>
+
+                    <input
+                        type="number"
+                        id="note2"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button onclick="changeValue('note2',1)">+</button>
+
+                </div>
+
+                <div class="subtotal" id="sub-note2">
+                    = ৳0
+                </div>
+
+            </div>
+
+            <!-- 1 -->
+            <div class="note-card note1">
+
+                <h3>৳1</h3>
+
+                <div class="counter">
+
+                    <button onclick="changeValue('note1',-1)">−</button>
+
+                    <input
+                        type="number"
+                        id="note1"
+                        value="0"
+                        min="0"
+                        oninput="calculateTotal()">
+
+                    <button onclick="changeValue('note1',1)">+</button>
+
+                </div>
+
+                <div class="subtotal" id="sub-note1">
+                    = ৳0
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Action Buttons -->
+
+        <section class="action-buttons">
+
+            <button
+                type="button"
+                class="btn btn-reset"
+                onclick="resetCalculator()">
+
+                রিসেট
+
+            </button>
+
+            <button
+                type="button"
+                class="btn btn-copy"
+                onclick="copyTotal()">
+
+                কপি করুন
+
+            </button>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer class="footer">
+
+            © 2026 Alisha Food & Beverage
+            <br>
+            All Rights Reserved.
+
+        </footer>
+
+    </div>
+
+    <script src="calculator.js"></script>
+
+</body>
+
+</html>
